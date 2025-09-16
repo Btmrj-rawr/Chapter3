@@ -1,6 +1,10 @@
+import java.util.Scanner;
+
 public class Task4 {
     public static void main(String[] args) {
-        String input = "civic";
+        System.out.println("Enter a string: ");
+        Scanner word = new Scanner(System.in);
+        String input = word.nextLine();
 
         StringBuilder sb = new StringBuilder(input);
         String reversed = sb.reverse().toString();
